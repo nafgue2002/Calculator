@@ -1,0 +1,73 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+#screen{
+  width: 283px;
+  height: 88px;
+  margin-bottom: 8px;
+  border-radius:10px;
+  background: #1e1e1e;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: right;
+}
+button{
+  width: 69px;
+  height: 58px;
+  border:none;
+  border-radius:13px;
+  font-weight: 700;
+  font-size: 20px;
+}
+button:active{
+  transform: scale(0.9);
+}
+div{
+  display: flex;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+.num{
+  background: #37474F;
+color: white;
+}
+.op{
+  background: #42A5F5;
+color: white;
+}
+.c{
+  background:rgb(213, 6, 6);
+color: white;
+}
+.eqv{
+    background:#14c23d;
+color: white;
+}
+.b{
+  background:#0f0f0f;
+color: white;
+}
+.calculator{
+  display: flex;
+  flex-direction: column;
+}
+.calculator{
+  display: flex;
+  flex-direction: column;
+}
+#screen{
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+@keyframes shake {
+    0%   { transform: translateX(0); }
+    25%  { transform: translateX(-10px); }
+    75%  { transform: translateX(10px); }
+    100% { transform: translateX(0); }
+}
+#screen.shake {
+    animation: shake 0.3s;
+}
